@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ILMA Bank - Account Details</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="scripts/auth.js"></script>
+    <script>protectPage();</script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ILMA Bank</div>
+
+        <nav>
+            <a href="profile.html">My Accounts</a>
+            <a href="transfer.html" id="transferLink">Transfer Money</a>
+            <a href="#" onclick="logout(); return false;">Logout</a>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+
+        <h1>Account Details</h1>
+
+        <section class="summary">
+
+            <h2 id="accountType">Account Type</h2>
+
+            <p>Account Number: <span id="accountId"></span></p>
+
+            <p>Current Balance</p>
+
+            <h2 id="accountBalance">$0.00</h2>
+
+        </section>
+
+        <section class="summary">
+
+            <h2>Transaction History</h2>
+
+            <label>Start Date</label>
+            <input type="date" id="startDate">
+
+            <label>End Date</label>
+            <input type="date" id="endDate">
+
+            <button id="filterBtn">Filter Transactions</button>
+
+            <table id="transactionTable">
+
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Description</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Balance</th>
+                    </tr>
+                </thead>
+
+                <tbody id="transactionBody">
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <span>Security & Privacy</span>
+        <span>Terms & Conditions</span>
+        <span>Contact Us</span>
+    </footer>
+
+    <script src="scripts/transactions.js"></script>
+    <script src="scripts/account.js"></script>
+
+</body>
+</html>

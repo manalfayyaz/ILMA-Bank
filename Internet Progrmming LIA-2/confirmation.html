@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ILMA Bank - Transfer Confirmation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="scripts/auth.js"></script>
+    <script>protectPage();</script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ILMA Bank</div>
+
+        <nav>
+            <a href="profile.html">My Accounts</a>
+            <a href="transfer.html">Transfer Money</a>
+            <a href="#" onclick="logout(); return false;">Logout</a>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+
+        <h1>Transfer Confirmation</h1>
+
+        <section class="summary" id="confirmationCard">
+
+            <div id="confirmationHeader">
+
+                <div id="successIcon">&#10003;</div>
+
+                <h2>Transfer Successful!</h2>
+
+                <p>Confirmation Code:
+                    <strong id="confirmationCode"></strong>
+                </p>
+
+                <h2 id="transferAmount"></h2>
+
+            </div>
+
+            <div class="confirmation-account">
+
+                <h3>From Account</h3>
+
+                <p>Account Type:
+                    <span id="fromType"></span>
+                </p>
+
+                <p>Account Number:
+                    <span id="fromNumber"></span>
+                </p>
+
+                <p>New Balance:
+                    <strong id="newFromBalance"></strong>
+                </p>
+
+            </div>
+
+            <div class="confirmation-account">
+
+                <h3>To Account</h3>
+
+                <p>Account Type:
+                    <span id="toType"></span>
+                </p>
+
+                <p>Account Number:
+                    <span id="toNumber"></span>
+                </p>
+
+                <p>New Balance:
+                    <strong id="newToBalance"></strong>
+                </p>
+
+            </div>
+
+            <button onclick="window.location.href='profile.html'">
+                Back to My Accounts
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <span>Security & Privacy</span>
+        <span>Terms & Conditions</span>
+        <span>Contact Us</span>
+    </footer>
+
+    <script src="scripts/confirmation.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ILMA Bank - Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="scripts/auth.js"></script>
+  
+    <script> protectPage(); </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ILMA Bank</div>
+
+        <nav>
+            <a href="profile.html">My Accounts</a>
+            <a href="transfer.html">Transfer Money</a>
+            <a href="#" onclick="logout(); return false;">Logout</a>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+
+        <h1 id="welcomeMessage">Welcome</h1>
+
+        <section class="summary">
+            <h2>Account Summary</h2>
+
+            <p>Total Balance</p>
+
+            <h2 id="totalBalance">$0.00</h2>
+        </section>
+
+        <h2>My Accounts</h2>
+
+        <div id="accounts"></div>
+
+    </main>
+
+    <footer>
+        <span>Security & Privacy</span>
+        <span>Terms & Conditions</span>
+        <span>Contact Us</span>
+    </footer>
+    <script src="scripts/transactions.js"></script>
+    <script src="scripts/profile.js"></script>
+
+</body>
+</html>

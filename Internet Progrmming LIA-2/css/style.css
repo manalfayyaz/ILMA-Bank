@@ -1,0 +1,285 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #500014;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav a {
+    margin: 15px;
+    text-decoration: none;
+    color: #500014;
+}
+
+/* Main section */
+
+.login-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 75vh;
+    padding: 50px;
+    background: #F5E9DA;
+}
+
+.welcome h1 {
+    font-size: 60px;
+}
+
+.welcome p {
+    font-size: 28px;
+}
+
+/* Login card */
+
+.login-card {
+    background-color: white;
+    width: 400px;
+    padding: 35px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #800020;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#errorMessage {
+    color: red;
+}
+
+/* Footer */
+
+footer {
+    background-color: #500014;
+    color: white;
+    padding: 30px;
+}
+
+footer span {
+    margin: 15px;
+}
+
+/* Profile page */
+
+.profile-container {
+    background-color: #F5E9DA;
+    padding: 40px 50px;
+    min-height: 75vh;
+}
+
+.summary {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+#totalBalance {
+    font-size: 35px;
+    color: #800020;
+}
+
+.account-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.account-card a {
+    color: #800020;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.account-card:hover {
+    background-color: #EAD8C5;
+}
+
+#accountType {
+    text-transform: capitalize;
+}
+
+#transactionTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+#transactionTable th {
+    background-color: #800020;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+#transactionTable td {
+    padding: 15px;
+    border-bottom: 1px solid #EAD8C5;
+}
+
+#transactionTable tr:nth-child(even) {
+    background-color: #F5E9DA;
+}
+
+#transactionTable tbody tr:hover {
+    background-color: #EAD8C5;
+}
+
+#startDate, #endDate {
+    padding: 10px;
+    border: 1px solid #800020;
+    border-radius: 5px;
+    color: #500014;
+    font-family: Arial, sans-serif;
+    margin: 10px;
+}
+
+#filterBtn {
+    width: auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 10px;
+}
+
+#filterBtn:hover {
+    background-color: #500014;
+}
+
+#transferForm {
+    max-width: 500px;
+    margin: auto;
+}
+
+#transferForm label {
+    display: block;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#transferForm select,
+#transferForm input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #800020;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #500014;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+#fromBalance,
+#toBalance {
+    color: #800020;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+#transferError {
+    color: red;
+    font-size: 14px;
+}
+
+#transferForm button {
+    margin-top: 20px;
+}
+
+#transferForm button:hover {
+    background-color: #500014;
+}
+
+#confirmationCard {
+    max-width: 600px;
+    margin: auto;
+}
+
+#confirmationHeader {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#successIcon {
+    background-color: #800020;
+    color: white;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    font-size: 35px;
+    line-height: 65px;
+    margin: 0 auto 20px;
+}
+
+#transferAmount {
+    font-size: 35px;
+    color: #800020;
+}
+
+.confirmation-account {
+    background-color: #F5E9DA;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.confirmation-account h3 {
+    color: #800020;
+    margin-top: 0;
+}
+
+#fromType,
+#toType {
+    text-transform: capitalize;
+}
+
+#newFromBalance,
+#newToBalance {
+    color: #800020;
+}
+
+#confirmationCard button:hover {
+    background-color: #500014;
+}
+
+.account-card {
+    text-transform: capitalize;
+}
